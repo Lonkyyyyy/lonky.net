@@ -98,6 +98,35 @@ body {
 }
 .back:hover { color: var(--text); }
 
+.wrap.narrow { max-width: 520px; }
+
+.links { display: flex; flex-direction: column; gap: 16px; }
+
+.tile.link {
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  min-height: 0;
+  padding: 16px 20px;
+}
+
+.link .icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--brand, #8a5cf0);
+  color: #fff;
+}
+
+.link .text { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.link .label { font-size: 1.35rem; }
+.link .arrow { font-size: 1.3rem; color: var(--muted); }
+
+.twitch { --brand: #9146ff; }
+
 @media (max-width: 420px) {
   .grid { gap: 12px; }
   .tile { min-height: 110px; padding: 16px; border-radius: 18px; }
